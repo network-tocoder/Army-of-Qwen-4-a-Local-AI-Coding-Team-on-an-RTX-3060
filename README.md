@@ -13,7 +13,7 @@ A cloud model plans the work. A local Qwen 4 on a 12 GB card writes the code. A 
 
 This repo has the project kit from the video: the rules, the contract, the judge, the sample statements and the setup steps. The video shows how it all runs together, including where it broke and how the team fixed itself, so watch it first.
 
-[![Video](https://img.shields.io/badge/WATCH%20THE%20VIDEO-NetworkCoder-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](VIDEO_URL)
+[![Video](https://img.shields.io/badge/WATCH%20THE%20VIDEO-NetworkCoder-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=bSEEQ57srwk)
 
 ---
 
