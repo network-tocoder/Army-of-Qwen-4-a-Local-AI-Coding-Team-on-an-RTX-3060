@@ -41,7 +41,7 @@ Four pieces make it a team instead of a chat:
 | Contract | `CONTRACT.md` | Exact function names, keys and types, plus who owns which file. |
 | Judge | `judge/score.py` | Compares the output with an answer key. A worker can't just say "done". |
 
-▶ ▶ The judge is the part that keeps it honest: see it in action in the [video](https://www.youtube.com/watch?v=bSEEQ57srwk).
+▶  The judge is the part that keeps it honest: see it in action in the [video](https://www.youtube.com/watch?v=bSEEQ57srwk).
 
 ---
 
