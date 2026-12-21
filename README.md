@@ -41,7 +41,7 @@ Four pieces make it a team instead of a chat:
 | Contract | `CONTRACT.md` | Exact function names, keys and types, plus who owns which file. |
 | Judge | `judge/score.py` | Compares the output with an answer key. A worker can't just say "done". |
 
-▶ The judge is the part that keeps it honest: see it in action in the video at [mm:ss](VIDEO_URL&t=JUDGE_SECONDS).
+▶ ▶ The judge is the part that keeps it honest: see it in action in the [video](https://www.youtube.com/watch?v=bSEEQ57srwk).
 
 ---
 
@@ -176,7 +176,7 @@ pytest
 
 ### Engine check: same card, each engine's own build of Qwen4 35B
 
-▶ In the video at [mm:ss](VIDEO_URL&t=ENGINE_SECONDS).
+▶ Shown in the [video](https://www.youtube.com/watch?v=bSEEQ57srwk).
 
 | Agents at once | llama.cpp (UD-IQ3_XXS) | Strata (Compact) | Basalt-Ampere (NVFP4) |
 |---|---|---|---|
