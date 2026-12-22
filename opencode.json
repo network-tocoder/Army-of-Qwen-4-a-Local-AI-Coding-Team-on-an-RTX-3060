@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local Qwen4 (RTX 3060 12GB)",
+      "options": { "baseURL": "http://localhost:8080/v1" },
+      "models": { "qwen4": { "name": "Qwen4 35B IQ3_XXS" } }
+    }
+  },
+  "model": "local/qwen4"
+}

@@ -1,0 +1,6 @@
+pdfplumber
+pymupdf
+rapidocr-onnxruntime
+openpyxl
+streamlit
+pytest
